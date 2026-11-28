@@ -1,0 +1,10 @@
+[package]
+name = "handy-bridge"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+handy-proto.workspace = true
+alsa.workspace = true
+libc.workspace = true

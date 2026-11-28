@@ -1,0 +1,8 @@
+[package]
+name = "handy-core"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+handy-proto.workspace = true

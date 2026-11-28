@@ -1,0 +1,12 @@
+[package]
+name = "handy-device"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+handy-proto.workspace = true
+handy-core.workspace = true
+handy-gfx.workspace = true
+handy-audio.workspace = true
+libc.workspace = true

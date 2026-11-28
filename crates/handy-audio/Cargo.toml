@@ -1,0 +1,16 @@
+[package]
+name = "handy-audio"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+sonido-core.workspace = true
+sonido-effects.workspace = true
+sonido-registry.workspace = true
+sonido-patch.workspace = true
+sonido-rigs.workspace = true
+sonido-synth.workspace = true
+libc.workspace = true
+libloading.workspace = true
+serde_json.workspace = true
