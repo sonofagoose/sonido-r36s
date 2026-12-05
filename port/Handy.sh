@@ -4,8 +4,19 @@
 # USB-Ethernet peer (10.36.<unit>.2), and runs handy-device on cores 0-2.
 set -u
 HERE="$(dirname "$(readlink -f "$0")")"
-BIN="$HERE/handy/handy-device"
-LOG="$HERE/handy/handy-last.log"
+if [ -x "$HERE/handy/handy-device" ]; then
+  HANDYDIR="$HERE/handy"
+elif [ -x "/roms2/ports/handy/handy-device" ]; then
+  HANDYDIR="/roms2/ports/handy"
+else
+  HANDYDIR="/roms/ports/handy"
+fi
+BIN="$HANDYDIR/handy-device"
+LOG="$HANDYDIR/handy-last.log"
+
+if [ -r /opt/inttools/gamecontrollerdb.txt ]; then
+  export SDL_GAMECONTROLLERCONFIG_FILE="${SDL_GAMECONTROLLERCONFIG_FILE:-/opt/inttools/gamecontrollerdb.txt}"
+fi
 
 if [ ! -x "$BIN" ]; then
   echo "handy-device binary missing at $BIN" | tee "$LOG"
