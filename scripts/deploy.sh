@@ -3,8 +3,8 @@
 set -euo pipefail
 
 ROOT="$(cd "$(dirname "$(readlink -f "$0")")/.." && pwd)"
-R36S="${R36S_CRADLE:-$ROOT/../r36s-cradle}/tools/cradle-host"
-[ -x "$R36S" ] || R36S="/home/moth/Projects/gameguy/probe/tools/r36s.sh"
+R36S="${R36S_CRADLE:-$ROOT/../handy}/tools/cradle-host"
+[ -x "$R36S" ] || R36S="/home/moth/Projects/treaty/probe/tools/r36s.sh"
 
 UNIT="${1:-}"
 if [ -z "$UNIT" ]; then

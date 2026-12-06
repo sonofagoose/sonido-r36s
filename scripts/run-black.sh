@@ -3,7 +3,7 @@
 set -euo pipefail
 
 ROOT="$(cd "$(dirname "$(readlink -f "$0")")/.." && pwd)"
-R36S="/home/moth/Projects/gameguy/probe/tools/r36s.sh"
+R36S="/home/moth/Projects/treaty/probe/tools/r36s.sh"
 BRIDGE="$ROOT/target/release/handy-bridge"
 
 UNIT=""

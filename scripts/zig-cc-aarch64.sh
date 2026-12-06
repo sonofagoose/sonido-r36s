@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 set -euo pipefail
-ZIG="/home/moth/Projects/gameguy/.tools/zig/zig"
+ZIG="/home/moth/Projects/treaty/.tools/zig/zig"
 if [ ! -x "$ZIG" ]; then
   echo "error: zig not found at $ZIG" >&2
   exit 1
